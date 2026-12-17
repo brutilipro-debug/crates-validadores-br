@@ -1,0 +1,14 @@
+[package]
+name = "validadores-br"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Williamson"]
+homepage = "https://utiliprobr.com"
+repository = "https://github.com/brutilipro-debug/crates-validadores-br"
+readme = "README.md"
+description = "Validadores e geradores brasileiros em Rust: CPF, CNPJ (inclusive alfanumérico) e PIS/PASEP. Brazilian CPF, CNPJ and PIS validators and generators, with no dependencies."
+keywords = ["cpf", "cnpj", "pis", "brazil", "validation"]
+exclude = [".github/*"]
+
+[dependencies]
